@@ -20,7 +20,7 @@
 
       <div class="google-row">
         <a
-          href="https://www.google.com/search?q=united+royal+tours+and+travels+kashmir"
+          href="/"
           target="_blank"
           class="google-btn"
         >

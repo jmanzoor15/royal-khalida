@@ -48,7 +48,7 @@ const posts = [
     title: 'Heritage of Kashmir: Food, Shrines & Shopping',
     excerpt: 'From the elaborate Wazwan feast to Mughal masterpiece gardens and fragrant saffron bazaars — Kashmir\'s culture is extraordinary.',
     tag: 'Culture',
-    image: U('1542654650886-0b56f80e6413'),
+    image: U('1598091383021-15ddea10925d')
   },
   {
     slug: 'gulmarg-gondola',

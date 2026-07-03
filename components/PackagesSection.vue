@@ -79,7 +79,7 @@ const kashmirPackages = [
     id: 'k1',
     duration: '3 Nights / 4 Days',
     name: 'Sweet & Short Kashmir Tour',
-    price: 'AED 299',
+    price: null,
     priceNote: 'per person',
     includes: ['Hotels', 'Transfer Taxi', 'Meals', 'Free Shikara Ride'],
     image: U('1501854140801-50d01698950b'), // mountain lake — Dal Lake feel
@@ -89,7 +89,7 @@ const kashmirPackages = [
     id: 'k2',
     duration: '4 Nights / 5 Days',
     name: 'Classic Kashmir Getaway',
-    price: 'AED 399',
+    price: null,
     priceNote: 'per person',
     includes: ['Hotels', 'Transfer Taxi', 'Meals', 'Free Shikara Ride'],
     image: U('1434394354979-a235cd36269d'), // valley reflection — garden/meadow
@@ -99,7 +99,7 @@ const kashmirPackages = [
     id: 'k3',
     duration: '5 Nights / 6 Days',
     name: 'Heavenly Retreat Package',
-    price: 'AED 499',
+    price: null,
     priceNote: 'per person',
     includes: ['Hotels', 'Transfer Taxi', 'Meals', 'Free Shikara Ride'],
     image: U('1527004013197-933c4bb611b3'), // misty river valley — Pahalgam
@@ -142,7 +142,7 @@ const ladakhPackages = [
     id: 'l1',
     duration: '5 Nights / 6 Days',
     name: 'Mystical Ladakh Escape',
-    price: 'AED 449',
+    price: null,
     priceNote: 'per person',
     includes: ['Hotels', 'Transfer Taxi', 'Meals', 'Oxygen Cylinder', 'ILP Permit'],
     image: U('1464822759023-fed622ff2c3b'), // arid rocky peaks — Ladakh feel
@@ -152,7 +152,7 @@ const ladakhPackages = [
     id: 'l2',
     duration: '6 Nights / 7 Days',
     name: 'Majestic Ladakh Escape',
-    price: 'AED 699',
+    price: null,
     priceNote: 'per person',
     includes: ['Hotels', 'Transfer Taxi', 'Meals', 'Oxygen Cylinder', 'ILP Permit'],
     image: U('1486870591958-9b9d0d1dda99'), // vast mountain valley — Nubra
@@ -162,7 +162,7 @@ const ladakhPackages = [
     id: 'l3',
     duration: '7 Nights / 8 Days',
     name: 'Grand Ladakh Odyssey',
-    price: 'AED 999',
+    price: null,
     priceNote: 'per person',
     includes: ['Hotels', 'Transfer Taxi', 'Meals', 'Oxygen Cylinder', 'ILP Permit'],
     image: U('1449136139840-a9fce5f4c4a5'), // dramatic highland panorama
